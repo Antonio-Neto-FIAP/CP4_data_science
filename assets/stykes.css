@@ -1,0 +1,141 @@
+.profile-photo {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10%;
+    border: 2px solid #00bc8c;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.profile-photo:hover {
+    transform: scale(1.04);
+}
+
+.badge-role {
+    display: inline-block;
+    padding: 6px 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: #fff;
+    background: linear-gradient(135deg, #00bc8c, #3498db);
+    width: 100%;
+    border-radius: 10px;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 24px;
+    border-radius: 8px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.social-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+    filter: brightness(1.15);
+    color: #fff;
+}
+
+.linkedin-btn {
+    background-color: #0077b5;
+}
+
+.github-btn {
+    background-color: #333;
+    border: 1px solid #555;
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #00bc8c;
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid rgba(0, 188, 140, 0.3);
+}
+
+.qual-card {
+    background-color: #2b3035;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-left: 3px solid #00bc8c;
+    border-radius: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.qual-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.skill-icon {
+    font-size: 1.2rem;
+    color: #00bc8c;
+}
+
+.skill-icon-lg {
+    font-size: 2rem;
+    color: #3498db;
+}
+
+.kpi-icon {
+    font-size: 1.8rem;
+    color: #3498db;
+}
+
+.kpi-value {
+    font-size: 1.6rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.kpi-label {
+    font-size: 0.8rem;
+    color: #adb5bd;
+    margin-top: 2px;
+}
+
+.filter-label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #adb5bd;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    margin-bottom: 4px;
+}
+
+.DateInput_input,
+.DateRangePickerInput {
+    background-color: #2b3035 !important;
+    color: #fff !important;
+}
+
+.DateRangePickerInput {
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-radius: 8px;
+}
+
+:root {
+    --Dash-Fill-Inverse-Strong: #2b3035 !important;
+    --Dash-Text-Strong: #fff !important;
+    --Dash-Text-Weak: #adb5bd !important;
+    --Dash-Text-Disabled: #adb5bd !important;
+    --Dash-Stroke-Strong: rgba(255, 255, 255, 0.15) !important;
+    --Dash-Stroke-Weak: rgba(255, 255, 255, 0.08) !important;
+    --Dash-Fill-Interactive-Strong: #00bc8c !important;
+    --Dash-Fill-Interactive-Weak: rgba(0, 188, 140, 0.12) !important;
+    --Dash-Fill-Primary-Hover: rgba(255, 255, 255, 0.06) !important;
+    --Dash-Fill-Primary-Active: rgba(255, 255, 255, 0.1) !important;
+    --Dash-Fill-Disabled: rgba(255, 255, 255, 0.08) !important;
+}
